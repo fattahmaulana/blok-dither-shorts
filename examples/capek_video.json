@@ -1,0 +1,19 @@
+{
+ "total": 15.0, "vo": 0.1,
+ "shots": [
+  {"start": 0, "end": 5, "job": "kamar", "zoom": [1.0, 1.15], "focus": [108, 230],
+   "effects": [{"type": "darken", "start": -1, "end": 1.5, "ramp": 1.5, "amount": 0.3}]},
+  {"start": 5, "end": 10, "job": "jalan", "zoom": [1.05, 1.15], "focus": [108, 200],
+   "effects": [{"type": "rain", "start": 5, "end": 99, "ramp": 1.0, "amount": 0.7},
+               {"type": "desat", "start": 5, "end": 99, "ramp": 1.0, "amount": 0.25}]},
+  {"start": 10, "end": 15, "job": "bukit", "zoom": [1.15, 1.0], "focus": [108, 200],
+   "effects": [{"type": "rays", "start": 11, "end": 99, "ramp": 1.0, "amount": 0.45}]}
+ ],
+ "blocks": [
+  [[0.3, 2.4, "Kamu pulang, lalu duduk *lama*"], [2.6, 4.6, "di pinggir kasur."]],
+  [[5.2, 7.4, "Jalan yang sama, *tiap* *hari.*"]],
+  [[7.8, 9.6, "Tidak apa-apa kalau kamu *lelah.*"]],
+  [[10.3, 11.2, "#Pelan"], [11.4, 13.2, "juga tetap *maju.*"]]
+ ],
+ "notes": [], "cards": []
+}

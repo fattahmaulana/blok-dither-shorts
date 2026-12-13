@@ -1,0 +1,42 @@
+{
+ "duration": 57.6,
+ "vo": 0.1,
+ "mood": "sad",
+ "soft_until": 15,
+ "melody_from": 22.5,
+ "ending_from": 46.5,
+ "cues": [
+  {
+   "type": "heartbeat",
+   "t": 6.6,
+   "count": 14
+  },
+  {
+   "type": "gong",
+   "t": 17.74
+  },
+  {
+   "type": "whoosh",
+   "t": 23.1
+  },
+  {
+   "type": "swell",
+   "t": 31.0,
+   "dur": 3.0
+  },
+  {
+   "type": "rain",
+   "t": 41.2,
+   "dur": 6.0
+  },
+  {
+   "type": "chime",
+   "t": 50.15
+  },
+  {
+   "type": "swell",
+   "t": 53.6,
+   "dur": 3.5
+  }
+ ]
+}

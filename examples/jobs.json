@@ -1,0 +1,124 @@
+{
+ "kamar": {
+  "pose": "sit_edge",
+  "frames": 60,
+  "world": "room",
+  "sky": "void",
+  "cam": [
+   7,
+   -14,
+   6.5
+  ],
+  "look": [
+   0.5,
+   2.5,
+   3.4
+  ],
+  "lens": 32,
+  "at": [
+   0,
+   2.3,
+   0.65
+  ],
+  "face": 0
+ },
+ "jalan": {
+  "pose": "walk_bag",
+  "frames": 39,
+  "world": "street",
+  "sky": "night",
+  "cam": [
+   20,
+   -14,
+   6
+  ],
+  "look": [
+   -1,
+   0,
+   4.5
+  ],
+  "lens": 38,
+  "scroll": true,
+  "bag": true
+ },
+ "bukit": {
+  "pose": "look_up",
+  "frames": 60,
+  "world": "hill",
+  "sky": "dawn",
+  "cam": [
+   4,
+   -21,
+   4.5
+  ],
+  "look": [
+   0,
+   6,
+   6.0
+  ],
+  "lens": 30,
+  "at": [
+   0,
+   0,
+   1.25
+  ],
+  "face": 180
+ },
+ "duduk_lantai": {
+  "pose": "sit_floor",
+  "frames": 60,
+  "world": "void",
+  "sky": "void",
+  "cam": [
+   16.5,
+   -5.5,
+   5.5
+  ],
+  "look": [
+   0,
+   0,
+   2.6
+  ],
+  "lens": 40
+ },
+ "teman": {
+  "pose": "sit_floor",
+  "frames": 60,
+  "world": "void",
+  "sky": "void",
+  "cam": [
+   8.5,
+   15.5,
+   6.5
+  ],
+  "look": [
+   1.5,
+   0,
+   2.6
+  ],
+  "lens": 40,
+  "friend": [
+   3.1,
+   0.5,
+   12
+  ],
+  "friend_outfit": "elder"
+ },
+ "bangkit": {
+  "pose": "rise",
+  "frames": 150,
+  "world": "hill",
+  "sky": "dawn",
+  "cam": [
+   12,
+   -16,
+   7
+  ],
+  "look": [
+   0,
+   -1.5,
+   3.2
+  ],
+  "lens": 40
+ }
+}

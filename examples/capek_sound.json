@@ -1,0 +1,24 @@
+{
+ "duration": 15.0,
+ "vo": 0.1,
+ "mood": "warm",
+ "soft_until": 5,
+ "melody_from": 10,
+ "ending_from": 10,
+ "cues": [
+  {
+   "type": "rain",
+   "t": 5,
+   "dur": 5
+  },
+  {
+   "type": "swell",
+   "t": 10.3,
+   "dur": 3
+  },
+  {
+   "type": "chime",
+   "t": 10.3
+  }
+ ]
+}

@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+r3d/
+*.mp4
+*.wav
+*.mp3
